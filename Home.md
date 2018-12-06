@@ -1,0 +1,2 @@
+# Need statement 
+launch  4 missile consecutively and effectively up to range of 4-8feet. It should work continuously Design an autonomous missile launcher which is stable, all terrain movable and must be able to by receiving  the signals sent by controller, elevating launcher , launching missile accurate to the target and reload automatically , after the launch .it should store 4 missiles at once whose weight must not be more than 4 kg and cost should not exceed Rs 4000. 
